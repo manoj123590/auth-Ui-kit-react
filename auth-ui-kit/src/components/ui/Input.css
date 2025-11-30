@@ -1,0 +1,66 @@
+/* Input Component Styles */
+
+.input-wrapper {
+    margin-bottom: var(--space-lg);
+    width: 100%;
+}
+
+.input-label {
+    display: block;
+    margin-bottom: var(--space-sm);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+.input-icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: var(--font-size-lg);
+    pointer-events: none;
+}
+
+.input-icon-left {
+    left: var(--space-md);
+}
+
+.input-icon-right {
+    right: var(--space-md);
+}
+
+.password-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    pointer-events: all;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    transition: transform var(--transition-fast);
+}
+
+.password-toggle:hover {
+    transform: translateY(-50%) scale(1.1);
+}
+
+.password-toggle:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+.input-error-message {
+    display: block;
+    margin-top: var(--space-xs);
+    font-size: var(--font-size-sm);
+    color: var(--error);
+    font-weight: 500;
+}
